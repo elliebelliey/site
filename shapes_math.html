@@ -5,26 +5,39 @@
     recent shapes of mine
 </h1>
 <body>
-as part of my research project this year, i learned a great deal about dual polyhedra and construction of reciprocal diagrams. luckily, a lot of this can be done in R^2 and R^3, so i made some handy solid body models for intuition that also happen to be properly geometrically constrained (can be used for design and calc checking).
-
+as part of my research project this year, i learned a great deal about dual polyhedra and construction of reciprocal diagrams. luckily, a lot of this can be done in R^2 and R^3, so i made some handy solid body models for intuition that are properly geometrically constrained.
 <br><br>
-note: i find it easiest to operate this using a mouse; ctrl+left or right button and drag to pan, left and drag to rotate, scroll wheel to zoom in and out, etc.
-<br><br>
+you can pan around or the little play button in the embedded figure can do it for you (i recommend trying this, i've been very amused).
+<h5>if viewing after report, brackets after title denote (MA498 report section / figure number)</h5>
+<h3>
+    a polyhedron with normals defined with a reciprocal diagram (4.2.3 Fig. 5)
+</h3>
+self-stressed graph ("form") on lower plane, z=0, defined reciprocal graph (dual with perpendicual edges, lengths proportional to force (i.e. &omega; times length) in corresponding edge) at z=1 (places so that one of the normals is vertical, for my convenience)
+<iframe src="4.2.3polyhedronfromnormals.HTML" width="800" height="600" style="border:none;"></iframe>
 
 <h3>
-    force diagram 2 ways
+    point to plane reciprocity (4.3.3 Fig. 8)
 </h3>
-"force" reciprocal diagram constructed two ways: using normal vectors through the faces of the form polyhedron, and as orthographic projection of the dual polyhedron (constructed with paraboloid)
+from intersection of 3 tangents to a conic (2wz=x^2+y^2), a plane is constructed. "form" diagram is shown below, the orthographic projection of the original polyhedron.
 
-"form" in red
-<iframe src="tet_force.HTML" width="800" height="600" style="border:none;"></iframe>
+<iframe src="4.3.3point_to_pl.HTML" width="800" height="600" style="border:none;"></iframe>
 
 <h3>
-    construction of dual polyhedron
+    dual polyhedron construction (4.3.3 Fig. 9)
 </h3>
+shown with and without bounding planes. a plane like the one in the prev. fig. is constructed for every vertex in the original polyhedron, and a new polyhedron is formed. the dual polyhedron is projected (onto a different plane, for clarity) and this is the "force" diagram!
+<iframe src="4.3.3dualwithplanes.HTML" width="800" height="600" style="border:none;"></iframe>
+<iframe src="4.3.3dualnoplanes.HTML" width="800" height="600" style="border:none;"></iframe>
 
+<h3>
+    a second reciprocal with normals, projections of dual polyhedra are valid maxwell reciprocals (4.3.3 Fig. 10/11)
+</h3>
+a second reciprocal is constructed by intersecting normals from the original (force) polyhedra with some z=constant plane (other gradient direction so 180 deg off from the other) and all three diagrams (form, force 1, force 2) are projected on a common plane and it is then apparent that the two reciprocal diagrams can be mapped via rigid motion/scaling, length of force diag proportional to force in original and corresponding edges are perpendicular.
 
-<iframe src="tet_dual.HTML" width="800" height="600" style="border:none;"></iframe>
+<iframe src="4.3.3fig10_11.HTML" width="800" height="600" style="border:none;"></iframe>
+
+<h2>misc.</h2>
+
 
 <h3>
     schlegel diagram of a cube
